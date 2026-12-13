@@ -681,27 +681,6 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* Takvim onaylanana kadar görünen kutu */
-.consent-gate {
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 18px;
-    padding: 30px 24px;
-    background: var(--cream);
-    border-radius: 12px;
-    text-align: center;
-    color: var(--muted);
-    font-size: 14px;
-}
-
-.consent-gate .consent {
-    font-size: 13px;
-    margin: 0;
-}
-
 /* hidden yazan öğeler her durumda gizli kalsın */
 [hidden] {
     display: none !important;

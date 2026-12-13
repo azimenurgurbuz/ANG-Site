@@ -32,5 +32,5 @@ koyun (eskisinin yerine). En az 800x1000 piksel dikey bir fotoğraf en iyi sonuc
 
 `index.html` dosyasına çift tıklayın, tarayıcıda açılır.
 
-**KVKK Aydınlatma Metni:** `kvkk.html` dosyası. Mesaj formu ve randevu takvimi,
-ziyaretçi bu metni okuduğunu işaretlemeden kullanılamaz.
+**KVKK Aydınlatma Metni:** `kvkk.html` dosyası. Mesaj formu, ziyaretçi bu metni
+okuduğunu işaretlemeden gönderilemez.
