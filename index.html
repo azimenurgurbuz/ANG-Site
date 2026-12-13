@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<!--
+==========================================================
+  NASIL DÜZENLENİR?
+
+  - Sitedeki YAZILAR bu dosyadadır. Bir yazıyı değiştirmek
+    için onu bu dosyada bulup değiştirmeniz yeterli.
+    (Not Defteri'nde Ctrl+F ile arayabilirsiniz.)
+  - RENKLER ve görünüm: css/style.css
+  - FOTOĞRAFLAR: images klasörü
+  - < > işaretleri arasındaki kodlara dokunmayın;
+    sadece aralarındaki yazıları değiştirin.
+
+  Ayrıntılı rehber: README.md
+==========================================================
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tarayıcı sekmesinde ve Google sonuçlarında görünen başlık -->
+    <title>Azime Nur Gürbüz | Klinik Psikolog</title>
+
+    <!-- Google sonuçlarında başlığın altında görünen kısa açıklama -->
+    <meta name="description"
+          content="Klinik Psikolog Azime Nur Gürbüz. Psikolojik danışmanlık ve terapi hizmetleri, online ön görüşme randevusu.">
+
+    <!-- Site WhatsApp veya Instagram'da paylaşıldığında görünen bilgiler -->
+    <meta property="og:title" content="Azime Nur Gürbüz | Klinik Psikolog">
+    <meta property="og:description" content="Psikolojik danışmanlık ve terapi hizmetleri.">
+    <meta property="og:image" content="images/profil.jpg">
+
+    <!-- Yazı tipleri (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap">
+
+    <!-- Sitenin görünüm dosyası -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+<!-- ==========================================================
+     1. ÜST MENÜ
+     ========================================================== -->
+
+<header>
+    <a href="#" class="logo">Azime Nur Gürbüz</a>
+
+    <nav aria-label="Ana menü">
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#yaklasim">Yaklaşımım</a>
+        <a href="#iletisim">İletişim</a>
+    </nav>
+</header>
+
+
+<!-- ==========================================================
+     2. GİRİŞ BÖLÜMÜ (sayfa açılınca ilk görünen kısım)
+     ========================================================== -->
+
+<section class="hero" id="anasayfa">
+    <div class="hero-container">
+
+        <div class="fade-up">
+            <div class="eyebrow">Klinik Psikolog</div>
+
+            <h1>Azime Nur Gürbüz</h1>
+
+            <h2>Klinik Psikolog</h2>
+
+            <p class="hero-text">
+                Kendinizi daha iyi anlamanız, duygularınızı keşfetmeniz
+                ve yaşamınızda daha sağlıklı bir denge kurmanız için
+                güvenli ve yargısız bir alan sunuyorum.
+            </p>
+
+            <div class="buttons">
+                <a href="#iletisim" class="button">Randevu Al</a>
+                <a href="#hakkimda" class="button button-outline">Hakkımda</a>
+            </div>
+        </div>
+
+        <!-- Profil fotoğrafı: değiştirmek için images klasöründeki
+             profil.jpg dosyasını aynı isimle yenisiyle değiştirin. -->
+        <div class="photo-area fade-up">
+            <div class="photo-frame">
+                <img id="profilFotografi"
+                     src="images/profil.jpg"
+                     alt="Klinik Psikolog Azime Nur Gürbüz">
+            </div>
+            <div class="decor-circle"></div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     3. HAKKIMDA
+     Soldaki görsel: images/about.jpg
+     Yeni paragraf eklemek için bir <p> ... </p> satırını
+     kopyalayıp altına yapıştırın.
+     ========================================================== -->
+
+<section class="about" id="hakkimda">
+    <div class="container about-grid">
+
+        <div class="about-decoration"></div>
+
+        <div>
+            <div class="section-label">Tanışalım</div>
+
+            <h3 class="section-title">Hakkımda</h3>
+
+            <div class="about-text">
+                <p>
+                    Merhaba, ben Azime Nur Gürbüz. Klinik psikolog olarak
+                    bireylerin psikolojik süreçlerini anlamalarına,
+                    kendilerini keşfetmelerine ve yaşamlarında ihtiyaç
+                    duydukları değişimleri gerçekleştirmelerine eşlik ediyorum.
+                </p>
+                <p>
+                    Terapi sürecinin güven, anlayış ve iş birliği temelinde
+                    ilerlemesine önem veriyorum. Her bireyin hikâyesinin
+                    kendine özgü olduğuna inanıyor ve terapi sürecini
+                    kişinin ihtiyaçlarına göre şekillendiriyorum.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     4. YAKLAŞIMIM (üç kart)
+     Her kartta yalnızca başlığı (<h4>) ve yazıyı (<p>)
+     değiştirmeniz yeterli. Simge kodlarına dokunmayın.
+     ========================================================== -->
+
+<section class="approach" id="yaklasim">
+    <div class="container">
+
+        <div class="section-label">Terapi süreci</div>
+
+        <h3 class="section-title">Güvenli bir alan</h3>
+
+        <p class="approach-intro">
+            Terapi sürecinde kişinin kendisini rahatça ifade edebilmesini,
+            anlaşılmış ve güvende hissetmesini önemsiyorum.
+        </p>
+
+        <div class="cards">
+
+            <!-- Kart 1 -->
+            <div class="card">
+                <div class="card-icon">
+                    <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                        <path d="M20.8 8.7c0 5.2-8.8 10.3-8.8 10.3S3.2 13.9 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z"/>
+                    </svg>
+                </div>
+                <h4>Güven</h4>
+                <p>
+                    Yargılamadan dinlemeye ve güvenli bir terapi ortamı
+                    oluşturmaya önem veriyorum.
+                </p>
+            </div>
+
+            <!-- Kart 2 -->
+            <div class="card">
+                <div class="card-icon">
+                    <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                        <circle cx="12" cy="7" r="3"/>
+                        <path d="M5 21c.7-4 3-6 7-6s6.3 2 7 6"/>
+                    </svg>
+                </div>
+                <h4>Özgünlük</h4>
+                <p>
+                    Her bireyin hikâyesinin farklı olduğunu kabul ediyor,
+                    terapi sürecini kişiye göre şekillendiriyorum.
+                </p>
+            </div>
+
+            <!-- Kart 3 -->
+            <div class="card">
+                <div class="card-icon">
+                    <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                        <path d="M20 4C11 4 5 8 5 15c0 3 2 5 5 5 7 0 10-7 10-16Z"/>
+                        <path d="M4 20c3-5 7-8 12-10"/>
+                    </svg>
+                </div>
+                <h4>Farkındalık</h4>
+                <p>
+                    Duyguları, düşünceleri ve davranışları daha iyi
+                    anlamaya yönelik bir süreç oluşturmayı amaçlıyorum.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     5. İLETİŞİM VE RANDEVU
+     Solda iletişim bilgileri, sağda randevu takvimi
+     ve mesaj formu.
+     ========================================================== -->
+
+<section class="contact" id="iletisim">
+    <div class="container contact-grid">
+
+        <!-- 5.1 İletişim bilgileri -->
+        <div class="contact-information">
+
+            <div class="section-label">İletişim</div>
+
+            <h3 class="section-title">Birlikte konuşalım.</h3>
+
+            <p class="contact-description">
+                Terapi süreci hakkında bilgi almak veya iletişime geçmek
+                için aşağıdaki iletişim kanallarını kullanabilirsiniz.
+            </p>
+
+            <div class="contact-info">
+
+                <!-- E-posta: adresi hem href="mailto:..." kısmında
+                     hem de altındaki yazıda değiştirin -->
+                <a class="contact-item" href="mailto:psk.azimenurgurbuz@gmail.com">
+                    <span class="contact-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="2"/>
+                            <path d="m3 7 9 6 9-6"/>
+                        </svg>
+                    </span>
+                    <span>psk.azimenurgurbuz@gmail.com</span>
+                </a>
+
+                <!-- WhatsApp -->
+                <a class="contact-item"
+                   href="https://wa.me/klinikpsikolog.azimenurgurbuz"
+                   target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                            <path d="M3.5 20.5 5 16.3A8.5 8.5 0 1 1 8 19.2Z"/>
+                            <path d="M9 9.2c.2 2.6 2.4 5 5.3 5.6l1.2-1.2-1.8-1-1 .7c-.9-.4-1.6-1.1-2-2l.7-1-1-1.8Z"/>
+                        </svg>
+                    </span>
+                    <span>WhatsApp'tan yazın</span>
+                </a>
+
+                <!-- Instagram -->
+                <a class="contact-item"
+                   href="https://instagram.com/klinikpsikolog.azimenurgurbuz"
+                   target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon">
+                        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="1"/>
+                        </svg>
+                    </span>
+                    <span>@klinikpsikolog.azimenurgurbuz</span>
+                </a>
+
+            </div>
+        </div>
+
+
+        <div class="contact-panels">
+
+            <!-- 5.2 Randevu takvimi (Cal.com)
+                 Takvimin ayarları bu dosyanın en altındadır. -->
+            <div class="contact-panel">
+                <h4 class="panel-title">Randevu Oluştur</h4>
+                <p class="panel-description">
+                    15 dakikalık ön görüşme için size uygun bir zaman seçebilirsiniz.
+                </p>
+                <div class="calendar-container">
+                    <div id="randevu-takvimi"></div>
+                </div>
+            </div>
+
+
+            <!-- 5.3 Mesaj formu
+                 Mesajlar, Google Apps Script ile e-postanıza gelir.
+                 action="..." kısmına Apps Script'in verdiği ".../exec"
+                 ile biten adres yazılır. Adres boşken form gönderilmez,
+                 ziyaretçiye e-posta veya WhatsApp ile ulaşması söylenir.
+                 Kurulum: form-kurulum klasöründeki KURULUM.md -->
+            <div class="contact-panel">
+                <h4 class="panel-title">Mesaj Gönder</h4>
+                <p class="panel-description">
+                    Sorularınızı yazabilirsiniz, en kısa sürede dönüş yaparım.
+                </p>
+
+                <iframe name="formCevabi" title="Form cevabı" hidden></iframe>
+
+                <form id="iletisimFormu"
+                      class="contact-form"
+                      action="https://script.google.com/macros/s/AKfycbyE17zwJDwPhOYdgQ2sMiqfy4V9pg5DyCijlVGQcQQOytPbShAveNS0nWKShS-5zNQ/exec"
+                      method="POST"
+                      target="formCevabi">
+
+                    <input type="text" name="name" placeholder="Adınız Soyadınız" required>
+                    <input type="email" name="email" placeholder="E-posta adresiniz" required>
+                    <input type="text" name="konu" placeholder="Konu">
+                    <textarea name="message" placeholder="Mesajınız" required></textarea>
+
+                    <!-- Bu iki alan gizlidir, dokunmayın -->
+                    <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off">
+                    <input type="hidden" name="requestId">
+
+                    <button type="submit">Mesaj Gönder</button>
+
+                    <p id="formDurumu" class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     6. ALT BİLGİ (yıl kendiliğinden güncellenir)
+     ========================================================== -->
+
+<footer>
+    © <span id="yil"></span> Azime Nur Gürbüz · Klinik Psikolog
+</footer>
+
+
+<!-- Sitenin küçük yardımcı kodları (yıl, form) -->
+<script src="js/site.js"></script>
+
+
+<!-- ==========================================================
+     7. CAL.COM RANDEVU TAKVİMİ
+     Takvimi değiştirmek için yalnızca aşağıdaki
+     calLink: "..." satırını değiştirin.
+     (Cal.com'da etkinliğinizin bağlantısının
+     cal.com/ sonrasındaki kısmı.)
+     ========================================================== -->
+
+<script>
+    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+
+    Cal("init", "on-gorusme", { origin: "https://app.cal.com" });
+    Cal.config = Cal.config || {};
+    Cal.config.forwardQueryParams = true;
+
+    Cal.ns["on-gorusme"]("inline", {
+        elementOrSelector: "#randevu-takvimi",
+        config: { layout: "month_view", useSlotsViewOnSmallScreen: "true" },
+
+        calLink: "azime-nur-gurbuz-02esv6/15-dakikalık-on-gorusme"
+    });
+
+    Cal.ns["on-gorusme"]("ui", { hideEventTypeDetails: false, layout: "month_view" });
+</script>
+
+</body>
+</html>
