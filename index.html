@@ -482,7 +482,24 @@
                     15 dakikalık ücretsiz ön görüşme için size uygun zamanı seçebilirsiniz.
                 </p>
                 <div class="calendar-container">
-                    <div id="randevu-takvimi"></div>
+
+                    <!-- Onay kutusu işaretlenene kadar takvim yerine
+                         bu kutu görünür; takvim onaydan sonra yüklenir -->
+                    <div id="takvimOnayAlani" class="consent-gate">
+                        <p>
+                            Randevu takvimini görüntülemek için lütfen
+                            aydınlatma metnini okuyup onaylayın.
+                        </p>
+                        <label class="consent">
+                            <input type="checkbox" id="takvimOnayKutusu">
+                            <span>
+                                <a href="kvkk.html" target="_blank">KVKK Aydınlatma Metni</a>'ni
+                                okudum ve anladım.
+                            </span>
+                        </label>
+                    </div>
+
+                    <div id="randevu-takvimi" hidden></div>
                 </div>
             </div>
 
@@ -510,7 +527,16 @@
                     <input type="text" name="name" placeholder="Adınız Soyadınız" required>
                     <input type="email" name="email" placeholder="E-posta adresiniz" required>
                     <input type="text" name="konu" placeholder="Konu">
-                    <textarea name="message" placeholder="Mesajınız" required></textarea>
+                    <textarea name="message" placeholder="Mesajınız (lütfen sağlık bilgisi paylaşmayın)" required></textarea>
+
+                    <!-- KVKK onayı: işaretlenmeden form gönderilemez -->
+                    <label class="consent">
+                        <input type="checkbox" name="kvkk" value="okudum" required>
+                        <span>
+                            <a href="kvkk.html" target="_blank">KVKK Aydınlatma Metni</a>'ni
+                            okudum ve anladım.
+                        </span>
+                    </label>
 
                     <!-- Bu iki alan gizlidir, dokunmayın -->
                     <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off">
@@ -533,6 +559,7 @@
 
 <footer>
     © <span id="yil"></span> Azime Nur Gürbüz · Klinik Psikolog
+    · <a href="kvkk.html">KVKK Aydınlatma Metni</a>
 </footer>
 
 
@@ -542,6 +569,7 @@
 
 <!-- ==========================================================
      9. CAL.COM RANDEVU TAKVİMİ
+     Takvim, ziyaretçi KVKK onay kutusunu işaretleyince yüklenir.
      Takvimi değiştirmek için yalnızca aşağıdaki
      calLink: "..." satırını değiştirin.
      (Cal.com'da etkinliğinizin bağlantısının
@@ -549,6 +577,8 @@
      ========================================================== -->
 
 <script>
+function takvimiYukle() {
+
     (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
 
     Cal("init", "on-gorusme", { origin: "https://app.cal.com" });
@@ -563,6 +593,15 @@
     });
 
     Cal.ns["on-gorusme"]("ui", { hideEventTypeDetails: false, layout: "month_view" });
+}
+
+// Onay kutusu işaretlenince takvimi göster ve yükle
+document.getElementById("takvimOnayKutusu").addEventListener("change", function () {
+    if (!this.checked) return;
+    document.getElementById("takvimOnayAlani").hidden = true;
+    document.getElementById("randevu-takvimi").hidden = false;
+    takvimiYukle();
+});
 </script>
 
 </body>
