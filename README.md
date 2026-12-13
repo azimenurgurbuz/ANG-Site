@@ -24,7 +24,7 @@ koyun (eskisinin yerine). En az 800x1000 piksel dikey bir fotoğraf en iyi sonuc
 **Rengi değiştirmek:** `css/style.css` dosyasının en üstündeki
 "1. RENKLER VE YAZI TİPLERİ" bölümünde renk kodunu değiştirin.
 
-**E-posta, WhatsApp, Instagram:** `index.html` içinde "5. İLETİŞİM VE RANDEVU" bölümünde.
+**E-posta, WhatsApp, Instagram:** `index.html` içinde "7. İLETİŞİM VE RANDEVU" bölümünde.
 
 **Randevu takvimi:** `index.html` dosyasının en altında, `calLink: "..."` satırı.
 

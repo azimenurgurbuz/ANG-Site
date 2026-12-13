@@ -332,8 +332,117 @@ nav a:hover {
 }
 
 
+
+/* Hakkımda altındaki kısa bilgi etiketleri */
+.about-facts {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.about-facts li {
+    font-size: 13px;
+    color: var(--sage-dark);
+    background: #eef2ea;
+    padding: 7px 14px;
+    border-radius: 20px;
+}
+
+
 /* ==========================================================
-   6. YAKLAŞIMIM BÖLÜMÜ (üç kart)
+   5b. MESLEKİ GELİŞİM (eğitimler ve yayınlar)
+   ========================================================== */
+
+.development {
+    background: var(--white);
+    text-align: center;
+}
+
+/* "Aldığım Eğitimler", "Yayınlar" ara başlıkları */
+.sub-heading {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--sage-dark);
+    margin: 10px 0 24px;
+}
+
+/* Eğitim kutucukları */
+.trainings {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 60px;
+}
+
+.training {
+    background: var(--cream);
+    border-radius: 16px;
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+}
+
+.training-title {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    line-height: 1.35;
+    color: var(--text);
+}
+
+.training-place {
+    font-size: 12px;
+    color: var(--sage-dark);
+}
+
+/* Yayın kartları */
+.publications {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    text-align: left;
+}
+
+.publication {
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--sage);
+    border-radius: 14px;
+    padding: 26px 26px 22px;
+}
+
+.publication-type {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 11px;
+    color: var(--sage);
+    margin-bottom: 10px;
+}
+
+.publication-title {
+    font-family: var(--font-heading);
+    font-size: 19px;
+    line-height: 1.4;
+    color: var(--sage-dark);
+    margin-bottom: 12px;
+}
+
+.publication-info {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* Ortalanmış buton (Görüşmeler bölümünün altında) */
+.buttons-center {
+    justify-content: center;
+    margin-top: 45px;
+}
+
+/* ==========================================================
+   6. YAKLAŞIMIM VE GÖRÜŞMELER (üç kartlı bölümler)
    ========================================================== */
 
 .approach {
@@ -610,6 +719,10 @@ footer {
         max-width: 100%;
     }
 
+    .trainings {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .calendar-container {
         height: 550px;
     }
@@ -674,6 +787,10 @@ footer {
         grid-template-columns: 1fr;
     }
 
+    .publications {
+        grid-template-columns: 1fr;
+    }
+
     .contact {
         text-align: center;
     }
@@ -704,7 +821,9 @@ footer {
     }
 
     nav {
-        gap: 22px;
+        gap: 8px 16px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
     nav a {
@@ -729,6 +848,10 @@ footer {
 
     .section-title {
         font-size: 36px;
+    }
+
+    .trainings {
+        grid-template-columns: 1fr;
     }
 
     .contact-panels {
