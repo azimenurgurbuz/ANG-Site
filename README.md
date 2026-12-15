@@ -34,3 +34,14 @@ koyun (eskisinin yerine). En az 800x1000 piksel dikey bir fotoğraf en iyi sonuc
 
 **KVKK Aydınlatma Metni:** `kvkk.html` dosyası. Mesaj formu, ziyaretçi bu metni
 okuduğunu işaretlemeden gönderilemez.
+
+## Google ve alan adı dosyaları (dokunmayın)
+
+| Dosya | Ne işe yarar |
+|---|---|
+| `CNAME` | Sitenin azimenurgurbuz.com adresinde açılmasını sağlar. Silinmemeli. |
+| `robots.txt` | Google'a siteyi tarayabileceğini söyler. |
+| `sitemap.xml` | Google'a sitedeki sayfaların listesini verir. Yeni bir sayfa eklenirse buraya da eklenmeli. |
+
+Google'da görünen başlık ve açıklama `index.html` dosyasının en üstündeki
+`<title>` ve `description` satırlarındadır.
